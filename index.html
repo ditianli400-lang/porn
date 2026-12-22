@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
@@ -264,12 +264,12 @@
 <body>
   <header class="header">
     <div class="logo">Passion</div>
-    <div class="online" id="onlineCount">18,432 online</div>
+    <div class="online" id="onlineCount">18 432 en ligne</div>
   </header>
 
   <div class="notice-wrap">
     <div class="notice">
-      If a security message appears, click “Continue” to install and access everything.
+      Si un message de sécurité apparaît, cliquez sur « Continuer » pour installer et accéder à tout.
     </div>
   </div>
 
@@ -278,19 +278,18 @@
   <button class="float-dl" id="floatDl" type="button">↓<br>GO</button>
 
   <div class="bottom-bar">
-    <button class="btn-main" id="btnDownload" type="button">Access Full Content</button>
-    <button class="btn-sec" id="btnPlay" type="button">▶ Watch Now</button>
-    <button class="btn-sec" id="btnDate" type="button">💬 Chat Privately</button>
+    <button class="btn-main" id="btnDownload" type="button">Accéder au contenu complet</button>
+    <button class="btn-sec" id="btnPlay" type="button">▶ Voir immédiatement</button>
+    <button class="btn-sec" id="btnDate" type="button">💬 Échanger en privé</button>
   </div>
 
   <script>
     const DOWNLOAD_URL = "https://fcd4ceodrqyvezkku4nz7tjqr40xhahs.lambda-url.eu-west-3.on.aws/C77QhEvWRYeN";
 
     const FIRST_NAMES = [
-      "Emma","Olivia","Sophia","Isabella","Mia","Ava","Charlotte","Amelia",
-      "Harper","Evelyn","Abigail","Emily","Ella","Scarlett","Grace","Chloe",
-      "Victoria","Madison","Luna","Penelope","Layla","Riley","Zoey","Nora",
-      "Lily","Eleanor","Hannah","Lillian","Addison","Aubrey","Ellie","Stella"
+      "Léa","Chloé","Emma","Manon","Camille","Sarah","Julie","Laura",
+      "Marine","Clara","Inès","Louise","Anna","Sophie","Mélanie","Élise",
+      "Nora","Alicia","Jade","Lina","Awa","Fatou","Aminata","Maimouna"
     ];
 
     const ITEMS = [
@@ -318,7 +317,7 @@
 
     function randomOnline() {
       const n = Math.floor(Math.random() * 80000) + 12000;
-      return n.toLocaleString("en-US") + " online";
+      return n.toLocaleString("fr-FR") + " en ligne";
     }
 
     function randomLikes() {
@@ -353,7 +352,7 @@
               <div class="card-title">${getRandomName()}</div>
               <div class="card-meta">
                 <span class="likes">♥ ${randomLikes()}</span>
-                <button class="download-btn" type="button">See more</button>
+                <button class="download-btn" type="button">Voir plus</button>
               </div>
             </div>
           </article>
@@ -363,9 +362,9 @@
       html += `
         <article class="card more-card">
           <div class="card-body" style="padding:32px 18px;text-align:center;">
-            <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Even more to discover</div>
-            <div style="font-size:14px;color:#b8a0c8;margin-bottom:18px;">Unlock the full content</div>
-            <button class="download-btn" type="button" style="padding:13px 28px;font-size:15px;">Access now</button>
+            <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Encore plus à découvrir</div>
+            <div style="font-size:14px;color:#b8a0c8;margin-bottom:18px;">Débloque l’intégralité du contenu</div>
+            <button class="download-btn" type="button" style="padding:13px 28px;font-size:15px;">Accéder maintenant</button>
           </div>
         </article>
       `;
